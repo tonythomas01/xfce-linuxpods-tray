@@ -11,7 +11,7 @@ same `io.github.Explor3Universe.LinuxPods.Manager` D-Bus service, so it works
 with whatever AirPods model the daemon supports and does not touch Bluetooth
 or the AirPods protocol itself.
 
-![Screenshot of the tray menu](screenshot.png)
+![Screenshot of the tray menu](screenshot-menu.png)
 
 ## Features
 
