@@ -48,6 +48,15 @@ LinuxPods does not pair them for you.
 
 ## Install
 
+### From Copr (Fedora 44/45)
+
+```bash
+sudo dnf copr enable 01tonythomas/xfce-linuxpods-tray
+sudo dnf install xfce-linuxpods-tray
+```
+
+### From source (current user)
+
 For the current user (no root needed):
 
 ```bash
