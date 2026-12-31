@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LinuxPods Tray
+Comment=AirPods battery and noise control in the system tray
+Exec=linuxpods-tray
+Icon=linuxpods-tray-anc
+Terminal=false
+Categories=Utility;
+Keywords=airpods;bluetooth;noise;anc;linuxpods;tray;
+StartupNotify=false
